@@ -1,4 +1,4 @@
-# Thakker & Associates — Professional Law Firm Website (Frontend Showcase)
+# Thakker & Associates — Professional Law Firm Website
 
 A modern, fully responsive, and highly animated website for **Thakker & Associates**, a premier law firm based in Gujarat led by Advocate Jaymin Thakker. 
 
