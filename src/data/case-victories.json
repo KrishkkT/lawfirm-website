@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Divorce & Alimony Dispute Resolution",
+    "type": "Family Law",
+    "description": "Successfully represented a client in a prolonged matrimonial dispute where divorce proceedings remained unresolved for more than seven years. The opposing party continued receiving monthly interim alimony during litigation. Through strategic legal representation, interim alimony payments were discontinued and the matter was conclusively settled with a one-time permanent alimony arrangement.",
+    "court": "Family Court",
+    "year": "2026",
+    "keyHighlight": "₹10,000/month alimony stopped after 7 years of litigation",
+    "clientType": "Individual Client"
+  },
+  {
+    "id": 2,
+    "title": "800 Insurance Claim Cases Dismissed in Single Hearing",
+    "type": "Consumer Law",
+    "description": "Successfully defended and secured dismissal of approximately 800 consumer forum matters filed under the Pradhan Mantri Fasal Bima Yojana scheme during a single day of proceedings. The matter involved large-scale insurance claim litigation and procedural defense strategy.",
+    "court": "Consumer Forum",
+    "year": "2024",
+    "keyHighlight": "800 cases dismissed in a single day",
+    "clientType": "Insurance / Scheme Authority"
+  },
+  {
+    "id": 3,
+    "title": "Revenue Case Restored After 29-Year Delay",
+    "type": "Revenue Law",
+    "description": "Successfully obtained restoration and reopening of a revenue matter despite an extraordinary delay of 29 years. Revenue courts typically reject matters involving such prolonged delay, however strategic legal arguments enabled the case to be admitted and reopened for adjudication.",
+    "court": "Revenue Court",
+    "year": "2026",
+    "keyHighlight": "Case reopened despite 29-year delay",
+    "clientType": "Land Owner"
+  }
+]
